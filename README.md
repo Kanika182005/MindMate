@@ -29,6 +29,27 @@ These notes describe the current code so contributors and visitors know what is 
 
 ---
 
+## 🖼️ Visual gallery
+
+The repository currently includes the following wellness-themed image assets. These are the project images, not captures of the rendered web pages.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kanika182005/MindMate/main/assets/girls-holding-hands.jpg" width="31%" alt="Illustration of supportive friendship" />
+  <img src="https://raw.githubusercontent.com/Kanika182005/MindMate/main/assets/flower-quote.jpg" width="31%" alt="Floral motivational quote artwork" />
+  <img src="https://raw.githubusercontent.com/Kanika182005/MindMate/main/assets/adhd-lightbulb.jpg" width="31%" alt="Lightbulb-themed awareness artwork" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kanika182005/MindMate/main/assets/flower-quote2.jpg" width="31%" alt="Second floral quote artwork" />
+  <img src="https://raw.githubusercontent.com/Kanika182005/MindMate/main/assets/quote-hand.jpg" width="31%" alt="Hand-themed quote artwork" />
+  <img src="https://raw.githubusercontent.com/Kanika182005/MindMate/main/assets/quote-hand2.jpg" width="31%" alt="Additional hand-themed quote artwork" />
+</p>
+
+**Explore the page source:** [Home](index.html) · [Chat](chat.html) · [Resources](resources.html) · [Profile](profile.html) · [Contact](contact.html)
+
+> Actual browser screenshots of each page can be added once the site is rendered in a browser or deployed. This gallery intentionally uses the image files already present in the repository rather than presenting mockups as real screenshots.
+
+---
+
 ## 🧰 Tech stack
 
 - **HTML5** — page structure and content
@@ -95,7 +116,7 @@ For a smoother development experience, you can open the folder in VS Code and us
 - Replace demo chart values with user-authorized, persisted data.
 - Connect the contact form to a real, secure form endpoint.
 - Improve keyboard accessibility, form feedback, and mobile navigation.
-- Add screenshots and a live demo when available.
+- Capture and add real browser screenshots of each page.
 
 ---
 
